@@ -1,0 +1,99 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;  /* Light grey background for a soft look */
+    color: #333; /* Dark text for contrast */
+    margin: 0;
+    padding: 0;
+  }
+  
+  .jumbotron {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);  /* Gradient background for the jumbotron */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;  /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Soft shadow for depth */
+  }
+  
+  .jumbotron h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .jumbotron p {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+  }
+  
+  /* Buttons Styling */
+  .btn {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    border-radius: 50px; /* Rounded buttons */
+    transition: all 0.3s ease; /* Smooth hover effect */
+    text-decoration: none;
+  }
+  
+  .btn-primary {
+    background-color: #007bff; /* Bootstrap's primary color */
+    border-color: #007bff;
+  }
+  
+  .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+  }
+  
+  .btn-lg {
+    font-size: 1.4rem;  /* Larger buttons for better visibility */
+    padding: 12px 30px;
+  }
+  
+  /* Footer Styles */
+  footer {
+    background-color: #343a40; /* Dark background for footer */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+  }
+  
+  footer a {
+    color: #f8f9fa; /* Light links for footer */
+    text-decoration: none;
+  }
+  
+  footer a:hover {
+    text-decoration: underline; /* Underline on hover for better interactivity */
+  }
+  
+  /* Responsiveness */
+  @media (max-width: 768px) {
+    .jumbotron h1 {
+      font-size: 2.5rem;  /* Slightly smaller header on smaller screens */
+    }
+  
+    .jumbotron p {
+      font-size: 1.1rem; /* Slightly smaller text on smaller screens */
+    }
+  
+    .btn-lg {
+      font-size: 1rem; /* Smaller button text on mobile */
+      padding: 8px 20px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .jumbotron h1 {
+      font-size: 2rem;  /* Even smaller header on very small screens */
+    }
+  
+    .btn-lg {
+      font-size: 0.9rem;
+      padding: 6px 18px;
+    }
+  }
+  
+  
